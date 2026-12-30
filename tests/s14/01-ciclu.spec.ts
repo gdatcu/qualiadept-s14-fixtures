@@ -109,6 +109,8 @@ test('finalizează unul din două task-uri noi', async ({ tracker }) => {
 
   // Pașii aceștia sunt scenariul, deci stau în test
   await tracker.addTask(primul, 'low');
+  // Salvează se reactivează abia după răspunsul serverului
+  await expect(tracker.taskRow(primul)).toBeVisible();
   await tracker.addTask(alDoilea, 'high');
   await tracker.completeTask(primul);
 
