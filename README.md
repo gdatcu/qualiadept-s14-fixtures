@@ -1,5 +1,7 @@
 # QualiAdept QA Automation Bootcamp – Sesiunea 14: Custom Fixtures & Data-Driven
 
+English version: https://github.com/gdatcu/qualiadept-s14-fixtures-en
+
 Repository-ul Sesiunii 14 (Modulul 6 – Arhitectură Premium & Scalabilitate): suita din S13 mutată pe
 **fixture-uri** și **date**. Testele nu mai au `beforeEach` copiat în fiecare fișier: cer după nume
 `{ tracker }`, `{ app }`, `{ raport }` sau `{ verifica }`, iar datele vin din fișiere JSON tipizate.
