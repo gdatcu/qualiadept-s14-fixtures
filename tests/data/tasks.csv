@@ -1,0 +1,4 @@
+name,priority,label
+CSV: import listă clienți,high,Ridicată
+CSV: filtrare după status,medium,Medie
+CSV: export în Excel,low,Scăzută

@@ -1,0 +1,18 @@
+[
+  {
+    "caz": "utilizator standard",
+    "user": "standard_user",
+    "rezultat": "inventar"
+  },
+  {
+    "caz": "utilizator blocat",
+    "user": "locked_out_user",
+    "rezultat": "blocat"
+  },
+  {
+    "caz": "parolă greșită",
+    "user": "standard_user",
+    "parola": "parola_gresita",
+    "rezultat": "login"
+  }
+]

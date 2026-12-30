@@ -1,0 +1,5 @@
+[
+  { "name": "Smoke: autentificare cu date valide", "priority": "high", "label": "Ridicată" },
+  { "name": "Smoke: căutare task după nume", "priority": "medium", "label": "Medie" },
+  { "name": "Smoke: export raport săptămânal", "priority": "low", "label": "Scăzută" }
+]

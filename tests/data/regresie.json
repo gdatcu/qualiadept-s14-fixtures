@@ -1,0 +1,8 @@
+[
+  { "name": "Regresie: resetare parolă expirată", "priority": "high", "label": "Ridicată" },
+  { "name": "Regresie: sortare după dată", "priority": "medium", "label": "Medie" },
+  { "name": "Regresie: paginare la 50 de rânduri", "priority": "low", "label": "Scăzută" },
+  { "name": "Regresie: diacritice în titlu (șțăîâ)", "priority": "medium", "label": "Medie" },
+  { "name": "Regresie: titlu foarte lung pentru un scenariu complex de testare", "priority": "high", "label": "Ridicată" },
+  { "name": "Regresie: caractere speciale & < > \" '", "priority": "low", "label": "Scăzută" }
+]

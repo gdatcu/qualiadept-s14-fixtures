@@ -1,0 +1,5 @@
+[
+  { "caz": "doar spații", "valoare": "   " },
+  { "caz": "un singur spațiu", "valoare": " " },
+  { "caz": "câmp golit", "valoare": "" }
+]
